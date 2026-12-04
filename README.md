@@ -99,9 +99,9 @@ A resume and job description matching application built using Java and Spring Bo
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=Anjul-shukla&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-stats-extended.vercel.app/api?username=Anjul-shukla\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Anjul-shukla&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Anjul-shukla\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
 
-\<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Anjul-shukla&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=Anjul-shukla\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Anjul-shukla&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Anjul-shukla\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
 
 \<br/>\<br/>
 
@@ -133,7 +133,9 @@ A resume and job description matching application built using Java and Spring Bo
 
 \</div>
 
-\<p align="center"> 📧 anjulshukla593\@gmail.com \</p>
+\<p align="center">
+📧 anjulshukla593\@gmail.com
+\</p>
 
 ---
 
